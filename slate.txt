@@ -1,0 +1,3 @@
+Ha vaLAKINEK felteszed hogy vegyen kenyeret kap a telefonon ertesitest arrol hogy vennie kell kenyeret a masiknak egy push notificationben
+
+a masik pedig ha kipipalja a felado kap egy valaszt arrol hogy teljesitve lett a keres
